@@ -1,9 +1,9 @@
 Start by reading a litle bit about Springbok then learn how to install the environment and a simple app.
 
 * Beginning
-  1. Presentation
-  2. Structure
-  3. Enhancers
+  1. [[Start_Presentation|Presentation]]
+  2. [[Start_Structure|Structure]]
+  3. [[Start_Enhancers|Enhancers]]
 
 * Installation
   1. Download and preparation
