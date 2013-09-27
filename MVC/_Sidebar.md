@@ -22,7 +22,7 @@
   5. [[Delete models|Models-Delete]]
   6. [[Callbacks|Models-Callbacks]]
   7. [[Associations|Models-Associations]]
-  8. [[Behaviors|Models-Behaviors]]
+  8. [[Behaviors|Behaviors]]
 
 * Controllers
   1. [[Controller Class|Controller-Class]]
