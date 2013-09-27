@@ -4,10 +4,10 @@
 
 #### Echo
 
-h() and h2() are functions equivalents to htmlspecialchars((string)$data,ENT_QUOTES,'UTF-8',true)
+`h()` is a function equivalents to `htmlspecialchars((string)$data,ENT_QUOTES,'UTF-8',true)`
 
 - ``<?= $var ?> = {$var} => <?php echo h($var) ?> ``
-- ``<?= 'Text' ?> = {$var} => <?php echo h2('Text') ?> ``
+- ``<?= 'Text' ?> = {$var} => <?php echo h('Text') ?> ``
 - ``<? $var ?> = {=$var} => <?php echo $var ?> ``
 - ``<? 'Text' ?> => <?php echo 'Text' ?> ``
 - ``{?e $var1 : $var2} => <?php echo (empty($var1) ? $var2 : $var1) ?> ``
