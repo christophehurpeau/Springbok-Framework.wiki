@@ -4,14 +4,15 @@ A controller is the place where actions are executed. A class always end by "Con
 
 #### Example
 
-<pre>
+```php
+<?php
 class SiteController extends Controller{
 	/** */
 	static function index(){
 		render();
 	}
 }
-</pre>
+```
 
 
 #### Actions
