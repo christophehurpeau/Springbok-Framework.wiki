@@ -1,4 +1,3 @@
-
 ### Presentation
 
 A layout contains presentation code that wraps around a view or another layout.
@@ -9,10 +8,15 @@ A layout contains presentation code that wraps around a view or another layout.
     <!DOCTYPE html>
     <html>
     	<head>
-    		<? HHtml::charset() ?>
-    		<title><?php echo h($layout_title) ?></title>
-    		<?php HHtml::cssLink(); HHtml::jsLink() ?>
-    		<? HHtml::favicon() ?>
+    		<? HHtml::metaCharset() ?>
+		<?php
+			HHead::title($layout_title);
+			HHead::linkCssAndJs();
+			HHead::favicon();
+			HHead::display();
+			HMeta::displayCanonical();
+		?>
+	</head>
     	</head>
     	<body>
     		<div id="container">{=$layout_content}</div>
