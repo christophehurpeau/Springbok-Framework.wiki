@@ -1,19 +1,19 @@
 Start by reading a litle bit about Springbok then learn how to install the environment and a simple app.
 
 * Beginning
-  1. [[Presentation|Start_Presentation]]
-  2. [[Structure|Start_Structure]]
-  3. [[Enhancers|Start_Enhancers]]
+  1. [[Presentation|Start-Presentation]]
+  2. [[Structure|Start-Structure]]
+  3. [[Enhancers|Start-Enhancers]]
 
 * Installation
-  1. Download and preparation
-  2. Webmanager
-  3. Eclipse
+  1. [[Download and preparation|Start-Installation]]
+  2. [[Webmanager|Start-Webmanager]]
+  3. [[Eclipse|Start-Eclipse]]
 
 * First application
-  1. App Structure
-  2. Configuration
-  3. Style Guide
+  1. [[App Structure|Start-AppStructure]]
+  2. [[Configuration|Start-Configuration]]
+  3. [[Style Guide|Style-Guide]]
 
 * The Enhance process
-  1. The preprocessor
+  1. [[The preprocessor|Enhance-Preprocessor]]
