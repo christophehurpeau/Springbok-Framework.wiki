@@ -29,3 +29,11 @@ web/
     img/ : default img dir
     js/ : default js dir
 ```
+
+### Others folders
+
+Usually a app folder contains also :
+
+- "db" : for translations sqlite files, and if needed, application`s db (depreciated)
+- "locales" : for translation yml files (usually, for french translations, contains fr.yml, frmodels.yml and frplugins.yml if your application use plugins)
+- "data" : images and others files uploaded by users
