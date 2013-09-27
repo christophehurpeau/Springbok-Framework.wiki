@@ -1,6 +1,6 @@
 Models are found using queries builders by calling a static method in a model.
 
-### Models are found using queries builders by calling a static method in a model.
+### Example
 
 <pre>
 $users=User::findAllByStatus(User::ACTIVE);
