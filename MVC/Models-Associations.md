@@ -15,7 +15,8 @@ _hasMany_, _belongsTo_ and _hasOne_ define how the connection between two models
 
 ### Model
 
-<pre>
+```php
+<?php
 class User extends SSqlModel{
 	// ...
 	public static $hasMany=array(
@@ -48,7 +49,7 @@ class User extends SSqlModel{
 		'Group'=>array('joins'=>array('UserGroup'))
 	);
 }
-</pre>
+```
 
 
 ### Configuration
