@@ -5,7 +5,7 @@ A layout contains presentation code that wraps around a view or another layout.
 ### Simple example
 
 ```html+php
-    <!DOCTYPE html>
+    <? HHtml::doctype() ?>
     <html>
     	<head>
     		<? HHtml::metaCharset() ?>
