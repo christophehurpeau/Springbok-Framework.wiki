@@ -15,9 +15,9 @@
 **1 Start**
 
 * Beginning
-  1. [[Presentation|Start_Presentation]]
-  2. [[Structure|Start_Structure]]
-  3. [[Enhancers|Start_Enhancers]]
+  1. [[Presentation|Start-Presentation]]
+  2. [[Structure|Start-Structure]]
+  3. [[Enhancers|Start-Enhancers]]
 
 * Installation
   1. Download and preparation
