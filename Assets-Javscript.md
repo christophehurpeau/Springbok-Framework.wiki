@@ -1,6 +1,3 @@
-General Usage
-==================
-
 global.js
 ------------------
 
@@ -30,7 +27,9 @@ Include a custom Js file
 
 It is as simple as include core js files ! See the following example :
 
-	include('myFolder/my_custom_js_file');
+```js
+include('myFolder/my_custom_js_file');
+```
 
 This will include the file from the path of the current enhanced file's parent directory
 
