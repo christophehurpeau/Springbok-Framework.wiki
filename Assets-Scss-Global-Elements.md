@@ -1,5 +1,4 @@
-Row and Lines
-------------------
+### Row and Lines
 
 ```html
 <div class="row">
@@ -11,8 +10,7 @@ Row and Lines
 The class `gut` next to the class `row` add space between columns
 
 
-Lists
-------------------
+### Lists
 
 ```html
 <ul class="nobullets">
