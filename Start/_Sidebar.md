@@ -20,9 +20,9 @@
   3. [[Enhancers|Start-Enhancers]]
 
 * Installation
-  1. [[Download and preparation|Start-Installation]]
-  2. [[Webmanager|Start-Webmanager]]
-  3. [[Eclipse|Start-Eclipse]]
+  1. [[Download and preparation|Installation]]
+  2. [[Webmanager|Webmanager]]
+  3. [[Eclipse|Eclipse]]
 
 * First application
   1. [[App Structure|Start-AppStructure]]
