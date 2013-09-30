@@ -1,6 +1,3 @@
-Plugin Searchable
-==================
-
 ### Config
 
 > config/enhance.php
