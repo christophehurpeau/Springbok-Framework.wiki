@@ -14,8 +14,8 @@ The structure of a plugin is the same as the project. Plugins are merged into th
 - [acl](https://github.com/christophehurpeau/Springbok-Framework-Plugins/blob/master/acl) : Access control list system, with management of the permissions in entry index
 - acl-admin : Access control list system, with management of the permissions in entry admin
 - [files](https://github.com/christophehurpeau/Springbok-Framework-Plugins/blob/master/files) : File library
-- users : a complete user system  
-- [[contactForm|Plugins-ContactForm]] : a simple contact form  
+- [users](https://github.com/christophehurpeau/Springbok-Framework-Plugins/blob/master/users) : a complete user system  
+- [contactForm](https://github.com/christophehurpeau/Springbok-Framework-Plugins/blob/master/contactForm) : a simple contact form  
 
 
 
