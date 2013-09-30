@@ -1,5 +1,6 @@
 ### Javascript
 
+1. [[General Usage]]
 
 ### Stylsheet : SCSS
 
