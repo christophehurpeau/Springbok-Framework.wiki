@@ -1,9 +1,16 @@
 body{
 	background: #426e90;
 }
+#main{
+	position:absolute;
+	top:5px;
+	bottom:5px;
+}
 #main > .site{
 	background: #f5f9fc;
 	border-radius: 3px;
+	height:100%;
+	margin:0 auto;
 }
 a{color:#245272}
 a.current{color:#4180a4}
