@@ -7,13 +7,13 @@ The structure of a plugin is the same as the project. Plugins are merged into th
 
 #### Presentation of Springbok plugins
 
-- base : included in ALL projects.
-- [[searchable|Plugins-Searchable]] : a powerfull system with models and components allowing you to search among multiple things, with keywords. This can be used without the search ability.
-- blog : a simple blog integration, extensible. Dependencies : searchable, seo
-- cms : a simple CMS integration, extensible. Dependencies : searchable, seo, files
-- acl : Access control list system, with management of the permissions in entry index
+- [base](https://github.com/christophehurpeau/Springbok-Framework-Plugins/blob/master/base) : included in ALL projects.
+- [searchable](https://github.com/christophehurpeau/Springbok-Framework-Plugins/blob/master/searchable) : a powerfull system with models and components allowing you to search among multiple things, with keywords. This can be used without the search ability.
+- [blog](https://github.com/christophehurpeau/Springbok-Framework-Plugins/blob/master/blog) : a simple blog integration, extensible. Dependencies : searchable, seo
+- [cms](https://github.com/christophehurpeau/Springbok-Framework-Plugins/blob/master/cms) : a simple CMS integration, extensible. Dependencies : searchable, seo, files
+- [acl](https://github.com/christophehurpeau/Springbok-Framework-Plugins/blob/master/acl) : Access control list system, with management of the permissions in entry index
 - acl-admin : Access control list system, with management of the permissions in entry admin
-- files : File library
+- [files](https://github.com/christophehurpeau/Springbok-Framework-Plugins/blob/master/files) : File library
 - users : a complete user system  
 - [[contactForm|Plugins-ContactForm]] : a simple contact form  
 
