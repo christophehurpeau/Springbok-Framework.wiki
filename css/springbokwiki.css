@@ -5,6 +5,8 @@ body{
 	position:absolute;
 	top:5px;
 	bottom:5px;
+	left:0;
+	right:0;
 }
 #main > .site{
 	background: #f5f9fc;
