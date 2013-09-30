@@ -1,6 +1,6 @@
 ### Javascript
 
-1. [[General Usage|Assets-General-Usage]]
+1. [[Javascript|Assets-Javascript]]
 
 ### Stylsheet : SCSS
 
