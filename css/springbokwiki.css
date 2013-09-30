@@ -19,3 +19,8 @@ a{color:#245272}
 a.current{color:#4180a4}
 a:hover{color:#81b7ce}
 a:visited{color:#245272;}
+
+.main .actions{
+	margin-bottom:15px;
+	letter-spacing:1px
+}
