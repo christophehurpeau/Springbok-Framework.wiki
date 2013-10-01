@@ -78,4 +78,6 @@ Controller::$defaultLayout='...';
 
 **Import actions from core :**
 
-```/* @ImportAction('core','Crud','index') */```
+```
+/* @ImportAction('core','Crud','index') */
+```
