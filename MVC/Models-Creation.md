@@ -3,7 +3,7 @@ Each model represent a database table. If your schema is generated (see the conf
 ```php
 <?php
 /** @TableAlias('u') @Created @Updated */
-class User extends Model{
+class User extends SSqlModel{
 	const BANISHED=0,ACTIVE=1,ADMIN=9;
 	
 	public 
