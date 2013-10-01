@@ -65,8 +65,12 @@ Controller::$defaultLayout='...';
 
 #### Import actions
 
-```/* @ImportAction('Site','index') */```
-```/* @ImportAction('admin','Site','index') */```
+```
+/* @ImportAction('Site','index') */
+```
+```
+/* @ImportAction('admin','Site','index') */
+```
 
 - 1st parameter optionnal : entry (default is index)
 - 2nd parameter : controller's name
