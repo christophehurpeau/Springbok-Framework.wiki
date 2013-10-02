@@ -8,7 +8,7 @@ class User extends SSqlModel{
 	/* @Extends('users','User') */
 
 	/* Here we want override fields
-	 * first_name and last_name are nullable, in the plugin they cannot
+	 * We make first_name and last_name nullable, in the plugin they aren't
 	 * We could also add new fields
 	 */
 	public
