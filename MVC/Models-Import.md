@@ -7,7 +7,10 @@ You can extends functionalities from Models, specially from plugins
 class User extends SSqlModel{
 	/* @Extends('users','User') */
 
-	/* Here we want override fields -- first_name and last_name are nullable, in the plugin they cannot */
+	/* Here we want override fields
+	 * first_name and last_name are nullable, in the plugin they cannot
+	 * We could also add new fields
+	 */
 	public
 		/** @SqlType('VARCHAR(100)') @Null
 		* @MinLength(2)
