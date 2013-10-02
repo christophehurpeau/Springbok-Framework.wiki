@@ -37,7 +37,7 @@ but also add annotations to the class
 
 1. The first argument is optional and define the plugin key. If not present, the model name is loaded from the application models folder, not from a plugin
 2. The second is the model name.
-3. The third, only present for `ImportFunction` and `ImportArrayFields` contains the function name or the field name or '#' if you want to import them all, except the ones redefined in this model.
+3. The third, only present for `ImportFunction` and `ImportArrayFields` contains the function name or the field name or '#' if you want to import them all, except the ones you redefined in your model.
 
 
 ### Imports
