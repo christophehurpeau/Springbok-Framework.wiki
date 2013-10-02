@@ -11,6 +11,7 @@ More info here : <http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93contro
   6. [[Callbacks|Models-Callbacks]]
   7. [[Associations|Models-Associations]]
   8. [[Behaviors|Behaviors]]
+  9. [[Import|Models-Import]]
 
 * Controllers
   1. [[Controller Class|Controller-Class]]
