@@ -35,7 +35,9 @@ but also add annotations to the class
 
 ### Arguments
 
-The first argument is optional and define the plugin key. The second is the model name. The third contains the function name or '#' if you want to import them all, except the ones redefined in this model.
+1. The first argument is optional and define the plugin key.
+2. The second is the model name.
+3. The third contains the function name or '#' if you want to import them all, except the ones redefined in this model.
 
 
 ### Imports
