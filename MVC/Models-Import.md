@@ -1,0 +1,48 @@
+### Extends
+
+You can extends functionalities from Models, specially from plugins
+
+```
+<?php
+class User extends SSqlModel{
+	/* @Extends('users' /* the plugin key */,'User' /* The model name */) */
+
+	/* Override and add fiels -- first_name and last_name : nullable */
+	public
+		/** @SqlType('VARCHAR(100)') @Null
+		* @MinLength(2)
+		*/ $first_name,
+		/** @SqlType('VARCHAR(100)') @Null
+		* @MinLength(2)
+		*/ $last_name;
+}
+```
+
+Extends is the same than :
+
+```
+/* @ImportConsts('users','User') */
+/* @ImportTraits('users','User') */
+/* @ImportFields('users','User') */
+/* @ImportArrayFields('users','User','#') */
+/* @ImportFunction('users','User','#') */
+```
+
+but also add annotations to the class
+
+### Arguments
+
+The first argument is optional and define the plugin key. The second is the model name. The third contains the function name or '#' if you want to import them all, except the ones redefined in this model.
+
+
+### Imports
+
+You can import constants : ``` const CONSTNAME=0; ```, with `ImportConsts`
+
+You can import traits : ``` use BNormalized, BSeo; ```, with `ImportTraits`
+
+You can import fields : ``` public /** @SqlType('varchar(100)') */ $fieldName; ```, with `ImportFields`
+
+You can import array fields : ``` public [static] $hasMany = array( 'ModelName2' ); ```, with `ImportArrayFields`
+
+You can import functions : ``` public|private|protected [static] function test(){ return 'Test !'; } ```, with `ImportFunction`
