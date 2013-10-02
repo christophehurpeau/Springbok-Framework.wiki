@@ -21,7 +21,7 @@ class User extends SSqlModel{
 }
 ```
 
-```/* @Extends('users','User') */``` is the same than :
+`/* @Extends('users','User') */` is the same than :
 
 ```
 /* @ImportConsts('users','User') */
