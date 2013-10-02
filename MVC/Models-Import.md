@@ -21,7 +21,7 @@ class User extends SSqlModel{
 }
 ```
 
-`/* @Extends('users','User') */` is the same than :
+`/* @Inherits('users','User') */` is the same than :
 
 ```
 /* @ImportConsts('users','User') */
@@ -31,7 +31,7 @@ class User extends SSqlModel{
 /* @ImportFunction('users','User','#') */
 ```
 
-but also add annotations to the class
+`Extends` is the same than `Inherits` but also add annotations to the class : ``` /** @TableAlias('u') @Created ... */ ```
 
 ### Arguments
 
