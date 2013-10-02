@@ -5,7 +5,7 @@ You can extends functionalities from Models, specially from plugins
 ```
 <?php
 class User extends SSqlModel{
-	/* @Extends('users' /* the plugin key */,'User' /* The model name */) */
+	/* @Extends('users','User') */
 
 	/* Override and add fiels -- first_name and last_name : nullable */
 	public
