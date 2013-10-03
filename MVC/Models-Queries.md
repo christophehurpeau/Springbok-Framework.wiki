@@ -1,10 +1,9 @@
-
 #### A simple example
 
-<pre>
-$users=User::QAll()->byStatus(User::ACTIVE);
-User::QDeleteAll()->byStatus(User::ACTIVE);
-</pre>
+```php
+$users=User::QAll()->byStatus(User::ACTIVE)->fetch();
+User::QDeleteAll()->byStatus(User::ACTIVE)->execute();
+```
     
 #### Presentation
 
@@ -14,11 +13,12 @@ Query builders are designed to simplify the queries you wanna do. In general, ea
 
 Each query builder can be created with a method in the SSqlModel Class :
 
-<pre>
+```
+<?php
 class SSqlModel implements Iterator{
 	/* ... */
 	public static function QAll(){return new QFindAll(static::$__className);}
-</pre>
+```
   
 #### Results
 
@@ -26,24 +26,27 @@ Every query builder has a method execute() which build the query into SQL, call 
 
 This method is auto-added in the enhance phase, but sometimes it's not what we want :
 
-<pre>
+```
+<?php
 /** @TableAlias('u') */
 class User extends SSqlModel{
 	// ...
 	
 	public static function findAllUser(){
+		return self::QAll()->fetch();
+		//is the same than
 		return self::QAll();
 	}
 	
 	public static function findAllUserByStatus($status=null){
 		$query=self::QAll();
 		if($status!==null) $query->byStatus($status);
-		return $query->execute();
+		return $query->fetch();
 	}
 }
-</pre>
+```
 
-When a variable starts with "query", execute must be called manually.
+When a variable starts with "query", `fetch()` or `execute()` must be called manually.
   
 #### Conditions
 
@@ -105,9 +108,9 @@ If the variable that does not begin by 'query', Springbok will add automatically
 
 Example :
 	
-	$users = User::QAll()->byStatus(User::ACTIVE);
+	$users = User::QAll()->byStatus(User::ACTIVE)->fetch();
 	$queryUsers = User::QAll()->byStatus(User::ACTIVE);
 	debug($users);
 	debug($queryUsers);
 	$queryUsers->addCondition('name LIKE','c%');
-	debug($queryUsers->execute());
+	debug($queryUsers->fetch());
