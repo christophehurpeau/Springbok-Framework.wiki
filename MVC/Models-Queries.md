@@ -107,10 +107,12 @@ If you want to store a query in a variable, for example if you want to build thi
 If the variable that does not begin by 'query', Springbok will add automatically an execute() statement, so this variable will contain the result of this query.
 
 Example :
-	
-	$users = User::QAll()->byStatus(User::ACTIVE)->fetch();
-	$queryUsers = User::QAll()->byStatus(User::ACTIVE);
-	debug($users);
-	debug($queryUsers);
-	$queryUsers->addCondition('name LIKE','c%');
-	debug($queryUsers->fetch());
+```
+<?php
+$users = User::QAll()->byStatus(User::ACTIVE)->fetch();
+$queryUsers = User::QAll()->byStatus(User::ACTIVE);
+debug($users);
+debug($queryUsers);
+$queryUsers->addCondition('name LIKE','c%');
+debug($queryUsers->fetch());
+```
