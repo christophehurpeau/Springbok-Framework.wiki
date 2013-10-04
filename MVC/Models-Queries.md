@@ -3,6 +3,7 @@
 ```php
 $users=User::QAll()->byStatus(User::ACTIVE)->fetch();
 User::QDeleteAll()->byStatus(User::ACTIVE)->execute();
+$aUser = User::QOne()->byIdAndStatus($id,User::ACTIVE)->mustFetch(); //return a 404 notFound if the query returns false
 ```
     
 #### Presentation
