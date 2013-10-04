@@ -4,6 +4,7 @@ You can extends functionalities from Models, specially from plugins
 
 ```
 <?php
+/** */
 class User extends SSqlModel{
 	/* @Extends('users','User') */
 
