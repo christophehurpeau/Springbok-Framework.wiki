@@ -6,7 +6,7 @@ And: git, sqlite3, pngcrush, optipng, sass, jpegoptim, yaml (re2c libyaml-dev ph
 
 On Ubuntu : 
 
-    sudo apt-add-repository ppa:christophe-hurpeau/springbok
+    sudo apt-add-repository ppa:christophe-hurpeau/springbok && sudo apt-get update
     sudo apt-get install springbok-php-dev
 
 MongoDB : <http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/>
@@ -35,7 +35,7 @@ MongoDB : <http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/>
 
 Or use my ppa
 
-    sudo apt-add-repository ppa:christophe-hurpeau/ppa
+    sudo apt-add-repository ppa:christophe-hurpeau/ppa && sudo apt-get update
     sudo apt-get install php-yaml
 
 
