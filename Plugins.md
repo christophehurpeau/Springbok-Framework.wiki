@@ -21,7 +21,7 @@ The structure of a plugin is the same as the project. Plugins are merged into th
 
 #### How to include a plugin
 
-###### In config/enhance.php
+> config/enhance.php
 
 ```
 <?php
@@ -35,7 +35,7 @@ return array(
 ```
 
 
-###### In config/_dev.php
+> config/_dev.php
 
 ```
 <?php
