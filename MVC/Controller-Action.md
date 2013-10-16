@@ -32,7 +32,7 @@ There is a few annotations that doesn't use the CValidation component :
 
 These annotations can be put in the class so they can ben applied to all methods.
 
-`@Check` and `@Acl` calls the application's classes `ACSecure` and `ACAcl`, by default a empty class (see [plugin base](https://github.com/christophehurpeau/Springbok-Framework-Plugins/tree/master/base/components). You can redefine their methods to adapt to your needs.
+`@Check` and `@Acl` calls the application's classes `ACSecure` and `ACAcl`, by default a empty class (see [plugin base](https://github.com/christophehurpeau/Springbok-Framework-Plugins/tree/master/base/components)). You can redefine their methods to adapt to your needs.
 
 ```php
 <?php
