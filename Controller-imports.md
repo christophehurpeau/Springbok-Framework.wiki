@@ -1,4 +1,4 @@
-#### Import actions
+### Import actions
 
 ```
 /* @ImportAction('Site','index') */
@@ -31,3 +31,24 @@
 - 2nd parameter : entry or '' if index
 - 3rd parameter : controller's name
 - 4th parameter : action's name
+
+
+### Import Functions
+
+Same arguments as import actions :
+
+```
+/* @ImportFunction('Site','_myFunction') */
+```
+```
+/* @ImportAction('admin','Site','myFunction') */
+```
+```
+/* @ImportAction('users','','User','myFunction') */
+```
+
+You can also import all non-redefined functions with `#` :
+
+```
+/* @ImportFunction('admin','Site','#') */
+```
