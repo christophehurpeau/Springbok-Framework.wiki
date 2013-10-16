@@ -52,9 +52,9 @@ Most of the protected static methods of the Controller are callable without "sel
 
 #### Default layout
 
-<pre>
+```
 Controller::$defaultLayout='...';
-</pre>
+```
 
 #### Class Annotations
 
