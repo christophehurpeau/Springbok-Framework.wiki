@@ -4,7 +4,7 @@ Parlons tout d'abord de l'exception : les Controlleurs ne sont pas chargés par 
 
 L'autoloader (`__autoload($className)`) utilise [Springbok::_findPath](http://api.springbok-framework.com/class-Springbok.html#__findPath).
 
-Toutes les classes de l'application doivent commencer par `A`, sauf les modèles (et les controlleurs). Est considéré comme un modèle toute classe qui n'a pas pour deuxième charactère une majuscule : P**o**st, C**o**mment, T**a**g. Vous ne pouvez ainsi pas nommer un modèle HPost.
+Toutes les classes de l'application doivent commencer par `A`, sauf les modèles (et les controlleurs). Est considéré comme un modèle toute classe qui n'a pas pour deuxième charactère une majuscule : Post, Comment, Tag. Vous ne pouvez ainsi pas nommer un modèle HPost.
 
 Les classes du cores (qui ne commencent pas par `A`) sont préfixées par une majuscule:
 - `C` pour les composants (dossier `components`) : CHttpRequest, CValidation
