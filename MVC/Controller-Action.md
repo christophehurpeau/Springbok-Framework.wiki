@@ -42,7 +42,7 @@ class TestController extends Controller{
 
 ### Param validation
 
-For each parameters, you can use [[Components_CValidation|validations annotations]] preceding by the name of the parameter and then ">" : 
+For each parameters, you can use [validations annotations](http://api.springbok-framework.com/class-CValidation.html) preceding by the name of the parameter and then ">" : 
 
 ```
 	/** @ValidParams
@@ -56,7 +56,7 @@ For each parameters, you can use [[Components_CValidation|validations annotation
 Or you can use quick annotations :
 
 - @Required : the parameters specified are required. Ex : @Required('id','postId')
-- @Valid : the parameters specified must be valid. Ex : @Valid('post')
+- @Valid : the parameters specified must be valid and required. Ex : @Valid('post')
 - @AllRequired : all the parameters are required
 
 ```
@@ -64,6 +64,13 @@ Or you can use quick annotations :
 	 * email > @Email
 	 */
 	function edit(int $id,int $postId,Post $post,$email)(){
+```
+
+`@Valid('Post')` is the same than 
+```
+	/** @Required('post')
+	 * post > @Valid
+	 */
 ```
 
 ### Easily create actions
