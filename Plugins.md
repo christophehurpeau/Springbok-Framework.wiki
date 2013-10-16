@@ -27,8 +27,10 @@ The structure of a plugin is the same as the project. Plugins are merged into th
 <?php
 return array(
 	'plugins'=>array(
+		// A Springbok Plugin : users
 		'users'=>array('SpringbokCore','users'),
 		
+		// A local plugin, from the plugins directory key "myplugins/2013", under the directory "local". This key is defined per environnement (see below) and could be anything.
 		'local'=>array('myplugins/2013','local'),
 	)
 );
