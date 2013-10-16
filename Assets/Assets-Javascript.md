@@ -7,6 +7,11 @@ function(window,document,Object,Array,Math,undefined){
 
 ```
 
+You can avoid compilation by ending your file with `.min.js`. However, this is not recommanded.
+
+If your file is destined to be included in another file, you can also prepend the name by `_` to avoid its compilation.
+
+
 ### Constantes
 
 You can use constantes :
