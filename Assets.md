@@ -1,3 +1,7 @@
+Assets are located in the `web` folder.
+
+In general, for included files, use the prefix `_` : they won't be compiled nor copied.
+
 ### Javascript
 
 1. [[Javascript|Assets-Javascript]]
