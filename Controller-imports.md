@@ -41,10 +41,10 @@ Same arguments as import actions :
 /* @ImportFunction('Site','_myFunction') */
 ```
 ```
-/* @ImportAction('admin','Site','myFunction') */
+/* @ImportFunction('admin','Site','myFunction') */
 ```
 ```
-/* @ImportAction('users','','User','myFunction') */
+/* @ImportFunction('users','','User','myFunction') */
 ```
 
 You can also import all non-redefined functions with `#` :
