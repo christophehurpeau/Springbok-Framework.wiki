@@ -4,22 +4,22 @@ An annotation is used in the method to simplify validations and security.
 
 ### Simple example
 
-<pre>
+```
 	/** @ValidParams @Required('post') @Post */
 	function edit(Post $post)(){
 		
 	}
-</pre>
+```
 
 This means that this request must be made in "POST", that the param "post" must exists.
 "ValidParams" means if the component "CValidation" has errors, then a 404 NotFound is returned. You could also write: 
 
-<pre>
+```
 	/** @Required('post') @Post */
 	function edit(Post $post)(){
 		if(CValidation::hasErrors()) notFound();
 	}
-</pre>
+```
 
 ### Global check
 
@@ -44,14 +44,14 @@ class TestController extends Controller{
 
 For each parameters, you can use [[Components_CValidation|validations annotations]] preceding by the name of the parameter and then ">" : 
 
-<pre>
+```
 	/** @ValidParams
 	 * post > @Valid
 	 * id > @Required
 	 * postId > @Required
 	 */
 	function edit(int $id,int $postId,Post $post)(){
-</pre>
+```
 
 Or you can use quick annotations :
 
@@ -59,9 +59,48 @@ Or you can use quick annotations :
 - @Valid : the parameters specified must be valid. Ex : @Valid('post')
 - @AllRequired : all the parameters are required
 
-<pre>
+```
 	/** @ValidParams @Required('id','postId') @Valid('post')
 	 * email > @Email
 	 */
 	function edit(int $id,int $postId,Post $post,$email)(){
-</pre>
+```
+
+### Easily create actions
+
+Springbok can generate 2 simple actions for you :
+
+```
+	/* @SimpleAction('index') */
+```
+is the same than
+```
+	/** */
+	function index(){
+		self::render();
+	}
+```
+
+```
+	/* @SimpleCheckedAction('index') */
+```
+is the same than
+```
+	/** @Check() */
+	function index(){
+		self::render();
+	}
+```
+
+You can also add a second param, which will be used as the param in the @Check validation :
+
+```
+	/* @SimpleCheckedAction('index','ACSecureAdmin') */
+```
+is the same than
+```
+	/** @Check('ACSecureAdmin') */
+	function index(){
+		self::render();
+	}
+```
