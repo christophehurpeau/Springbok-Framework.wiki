@@ -49,3 +49,19 @@ return array(
 #### How a plugin is merged into the app
 
 The enhance process first compile the app. Then each plugins is compiled in the app if the file doesn't exists already in the app (overrided). The exception is for config, plugin's config files are merged into the app's.
+
+If you need to override a plugin's model or controller or any other file in another plugin, you must place it before this plugin. The priority order is from the first to the last one.
+
+#### Dependencies
+
+A plugin can have dependencies of others plugins. This file is located under the config directory :
+
+> config/dependencies.php
+
+```
+<?php return array(
+	'searchable'=>array('SpringbokCore','searchable'),
+	'seo'=>array('SpringbokCore','seo'),
+	'connectedSite'=>array('SpringbokCore','connectedSite'),
+);
+```
