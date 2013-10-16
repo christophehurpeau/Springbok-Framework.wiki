@@ -1,7 +1,28 @@
-global.js
-------------------
+Javascript files are compiled with ClosureCompiler. For files are wrapped in a function:
 
-First, javascript from global.js file is **always** called. So, you must put your javascript in this file, or include other javascript librairies.
+```
+function(window,document,Object,Array,Math,undefined){
+//The code a the file
+})(window,document,Object,Array,Math);
+
+```
+
+### Constantes
+
+You can use constantes :
+
+```
+define('HELLO_CONSTANT','"Hello"');
+alert(HELLO_CONSTANT);
+```
+
+Constantes are replaces with their values using `str_replace`, so be carefull with your namings.
+
+`springbok.ajax.js` uses defines :
+```
+define('AJAX_CONTENT_EFFECT',true);
+define('UPDATE_H1_WITH_TITLE',false);
+```
 
 
 Include js libraries
