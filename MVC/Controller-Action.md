@@ -28,7 +28,7 @@ There is a few annotations that doesn't use the CValidation component :
 - @Post : check if the request use POST method (CHttpRequest::isPOST())
 - @Ajax : check if the request is Ajax (CHttpRequest::isAjax())
 - @Check : see <http://api.springbok-framework.com/class-CSecure.html#_checkAccess>
-- @Acl : see Acl plugin
+- @Acl : see <http://api.springbok-framework.com/class-CAcl.html#_checkAccess>
 
 These annotations can be put in the class so they can ben applied to all methods.
 
