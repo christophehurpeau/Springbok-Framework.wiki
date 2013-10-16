@@ -13,6 +13,7 @@ Start by reading a litle bit about Springbok then learn how to install the envir
 * First application
   1. [[App Structure|Start-AppStructure]]
   2. [[Configuration|Start-Configuration]]
+  2. [[Class Autoloader]]
   3. [[Style Guide|Style-Guide]]
 
 * The Enhance process
