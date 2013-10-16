@@ -70,6 +70,8 @@ Or you can use quick annotations :
 
 Springbok can generate 2 simple actions for you :
 
+#### @SimpleAction
+
 ```
 	/* @SimpleAction('index') */
 ```
@@ -80,6 +82,8 @@ is the same than
 		self::render();
 	}
 ```
+
+#### @SimpleCheckedAction
 
 ```
 	/* @SimpleCheckedAction('index') */
