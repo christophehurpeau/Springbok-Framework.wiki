@@ -43,6 +43,7 @@ return array(
 ```
 <?php
 return array(
+	// Only for locals plugins
 	'pluginsPaths'=>array(
 		'myplugins/2013'=>'/home/christophe/Travail/2013/plugins/',
 	)
