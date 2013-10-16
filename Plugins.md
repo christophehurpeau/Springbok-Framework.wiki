@@ -45,3 +45,7 @@ return array(
 	)
 );
 ```
+
+#### How a plugin is merged into the app
+
+The enhance process first compile the app. Then each plugins is compiled in the app if the file doesn't exists already in the app (overrided). The exception is for config, plugin's config files are merged into the app's.
