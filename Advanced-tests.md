@@ -24,3 +24,13 @@ class IndexTest extends STest{
 ```
 
 See the api : [STest](http://api.springbok-framework.com/class-STest.html), [TestNavigator](http://api.springbok-framework.com/class-TestNavigator.html)
+
+
+### Execute tests before git push :
+
+```
+#!/bin/sh
+git pull && sCli tests && git push
+```
+
+You can also use [post-receive hook](http://git-scm.com/book/en/Customizing-Git-Git-Hooks#Server-Side-Hooks) to launch tests on a server
