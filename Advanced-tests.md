@@ -25,6 +25,50 @@ class IndexTest extends STest{
 
 See the api : [STest](http://api.springbok-framework.com/class-STest.html), [TestNavigator](http://api.springbok-framework.com/class-TestNavigator.html)
 
+#### Examples
+
+```
+	public function aPage(){
+		$this->navigator()->foreachIndexAndMobile(function($n,$entry){
+			$n->get(array('/:slug','test-page'),$entry);
+			$html=$n->html200();
+			$metas=$n->checkMetas();
+			$this->equals($metas['title'],'My-Title');
+			$this->equals($metas['description'],'My-Description');
+			
+			$content=$html->find('#page',0)->find('div.variable',0);
+			$smallinfo=$content->find('div.smallinfo div');
+			$this->equals($smallinfo[0]->plaintext,'something-extraordinary !');
+		});
+	}
+
+```
+
+```
+<?php
+class AdminTest extends STest{
+	public static $perfect=false;
+	
+	public function index(){
+		$navigator = $this->navigator();
+		$navigator->useCookies()->setDefaultEntry('admin')->checkSSL(false);
+		
+		$navigator->get('/site/logout');
+		$navigator->checkRedirect('/');
+	}
+	
+	public function login(){
+		$navigator = $this->currentNavigator();
+		$navigator->params(array('user[email]'=>'my@email','user[pwd]'=>'myPassword'))->post('/site/login');
+		$navigator->checkRedirect('/');
+		$navigator->emptyParams();
+		
+		//checks if auth really worked
+		$navigator->get('/');
+		$navigator->status200();
+	}
+}
+```
 
 ### Execute tests before git push :
 
