@@ -34,3 +34,14 @@ git pull && sCli tests && git push
 ```
 
 You can also use [post-receive hook](http://git-scm.com/book/en/Customizing-Git-Git-Hooks#Server-Side-Hooks) to launch tests on a server
+
+```
+#!/bin/sh
+if [ $USER != 'www-data' ]; then
+        echo "The script must be launch by www-data"
+        exit
+fi
+result = "$(php /var/www/path/to/your/project/cli.php tests --nocolors)"
+if [ $? != '0' ]; then
+        echo $result | mail -s 'Tests Failed' your@mail
+fi
