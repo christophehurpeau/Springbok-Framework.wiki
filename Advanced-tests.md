@@ -33,9 +33,7 @@ See the api : [STest](http://api.springbok-framework.com/class-STest.html), [Tes
 git pull && sCli tests && git push
 ```
 
-### Execute tests after git push :
-
-You can also use [post-receive hook](http://git-scm.com/book/en/Customizing-Git-Git-Hooks#Server-Side-Hooks) to launch tests on a server
+### Execute tests on server :
 
 ```
 #!/bin/sh
@@ -47,3 +45,7 @@ result = "$(php /var/www/path/to/your/project/cli.php tests --nocolors)"
 if [ $? != '0' ]; then
         echo $result | mail -s 'Tests Failed' your@mail
 fi
+```
+
+
+You can also use [post-receive hook](http://git-scm.com/book/en/Customizing-Git-Git-Hooks#Server-Side-Hooks) to launch tests on a server. That implies to have a full project on a test environnement.
