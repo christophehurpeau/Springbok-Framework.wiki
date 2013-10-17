@@ -71,24 +71,31 @@ Join using associations can be used in any QFind queries.
 
 The method is : with()
 
-<pre>
+```
 User::QAll()->with('Profile',array('fields'=>'website'))
-	//or
-	User::QAll()->with('Profile','website')
-		=> SELECT u.*,p.website FROM users u LEFT JOIN profile p ON u.id=p.user_id
-	
-	Post::QAll()->with('User',array(
-		'fields'=>'first_name,last_name',
-		'with'=>array(
-			'Profile'=>array('fields'=>'website')
-		)
-	));
-	
-	User::QAll()->with('Post',array('fields'=>false,'isCount'=>true));
-	
-	// Utilisateur ayant des posts publiés
-	User::QAll()->with('Post',array('forceJoin'=>true))->where(array('p.status'=>Post::PUBLISHED))->groupBy('id');
-</pre>
+//or
+User::QAll()->with('Profile','website')
+=> SELECT u.*,p.website FROM users u LEFT JOIN profile p ON u.id=p.user_id
+
+Post::QAll()->with('User',array(
+	'fields'=>'first_name,last_name',
+	'with'=>array(
+		'Profile'=>array('fields'=>'website')
+	)
+));
+
+User::QAll()->with('Post',array('fields'=>false,'isCount'=>true));
+
+// Utilisateur ayant des posts publiés
+
+User::QAll()->with('Post',array('forceJoin'=>true))->where(array('p.status'=>Post::PUBLISHED))->groupBy('id');
+//or
+User::QAll()->withForce('Post')->where(array('p.status'=>Post::PUBLISHED))->groupBy('id');
+
+
+// Only one field
+User::ById($id)->withField('Profile','website');
+```
 
 
 ### hasManyThrough & hasOneThrough
