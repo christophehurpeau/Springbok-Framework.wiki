@@ -1,6 +1,6 @@
 [[Home]]
 
-1. [[Start|Start]]
+1. [[Start]]
 2. [[MVC]]
 3. [[Components]]
 4. [[Helpers]]
