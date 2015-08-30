@@ -1,14 +1,14 @@
 [[Home]]
 
-1. [[Start]]
-2. [[MVC]]
-3. [[Components]]
-4. [[Helpers]]
-5. [[Utils]]
-6. [[Behaviors]]
-7. [[Assets]]
-8. [[Plugins]]
-9. [[Advanced]]
+1. [[Start|Start]]
+2. [[MVC|MVC]]
+3. [[Components|Components]]
+4. [[Helpers|Helpers]]
+5. [[Utils|Utils]]
+6. [[Behaviors|Behaviors]]
+7. [[Assets|Assets]]
+8. [[Plugins|Plugins]]
+9. [[Advanced|Advanced]]
 
 ***
 
@@ -33,4 +33,3 @@
   1. [[Views|Views]]
   2. [[Layouts|Views-Layouts]]
   3. [[Elements|Views-Elements]]
-
